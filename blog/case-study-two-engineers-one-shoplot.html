@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ===== SEO TITLE & META ===== -->
+    <title>Case Study: Two Engineers, One Shoplot | Pak Haji Ali & Muiz Hot Chicken USJ 8</title>
+    <meta name="description" content="Our own case study: how two engineers turned a neighbourhood shoplot in USJ 8 into a franchise-tech and corridor play — parcel counter, viral chicken, and a PWA ordering moat. JAKIM Halal certified." />
+    <link rel="canonical" href="https://muizhotchicken.com/blog/case-study-two-engineers-one-shoplot" />
+
+    <!-- ===== OPEN GRAPH ===== -->
+    <meta property="og:title" content="Case Study: Two Engineers, One Shoplot | Pak Haji Ali & Muiz Hot Chicken USJ 8" />
+    <meta property="og:description" content="How we built a tech-enabled, multi-engine restaurant in a hidden residential shoplot in Subang Jaya — and opened a second outlet 1 km down the same road." />
+    <meta property="og:image" content="https://muizhotchicken.com/images/logo.webp" />
+    <meta property="og:url" content="https://muizhotchicken.com/blog/case-study-two-engineers-one-shoplot" />
+    <meta property="og:type" content="article" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- ===== SCHEMA MARKUP ===== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            "headline": "Case Study: How Two Engineers Turned a Neighbourhood Shoplot into a Franchise-Tech & Corridor Play",
+            "image": "https://muizhotchicken.com/images/logo.webp",
+            "author": {
+                "@type": "Organization",
+                "name": "Restoran Pak Haji Ali & Muiz Hot Chicken"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "Restoran Pak Haji Ali & Muiz Hot Chicken",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://muizhotchicken.com/logo.webp"
+                }
+            },
+            "datePublished": "2026-12-11",
+            "dateModified": "2026-12-11",
+            "description": "Our own case study: how two engineers turned a neighbourhood shoplot in USJ 8 into a franchise-tech and corridor play — parcel counter, viral chicken, and a PWA ordering moat."
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://muizhotchicken.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://muizhotchicken.com/blog/" },
+                { "@type": "ListItem", "position": 3, "name": "Case Study: Two Engineers, One Shoplot", "item": "https://muizhotchicken.com/blog/case-study-two-engineers-one-shoplot" }
+            ]
+        }
+    </script>
+
+    <!-- ===== FONT AWESOME ===== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- ===== SHARED STYLES ===== -->
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <style>
+        .blog-title .highlight {
+            color: #c0392b;
+            background: linear-gradient(145deg, #c0392b, #e74c3c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .usp-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin: 20px 0;
+        }
+        .usp-item {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 18px 16px;
+            text-align: center;
+            border: 1px solid #eee;
+            transition: 0.2s;
+        }
+        .usp-item:hover {
+            border-color: #c0392b;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+        }
+        .usp-item .icon {
+            font-size: 32px;
+            display: block;
+            margin-bottom: 6px;
+        }
+        .usp-item h4 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0 0 4px;
+            color: #1a1a2e;
+        }
+        .usp-item p {
+            font-size: 13px;
+            color: #666;
+            margin: 0;
+        }
+        .awards-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+            margin: 20px 0;
+        }
+        .award-item {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 14px 12px;
+            text-align: center;
+            border-left: 4px solid #ffb703;
+        }
+        .award-item .icon {
+            font-size: 28px;
+            display: block;
+        }
+        .award-item h4 {
+            font-size: 14px;
+            font-weight: 700;
+            margin: 4px 0 2px;
+        }
+        .award-item p {
+            font-size: 12px;
+            color: #888;
+            margin: 0;
+        }
+        .location-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 10px 0 20px;
+        }
+        .location-tags span {
+            background: #f0f0f0;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #1a1a2e;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="blog-container">
+
+        <!-- ===== TOP BAR ===== -->
+        <div class="top-bar">
+            <a href="https://muizhotchicken.com/" class="back-home">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+            <div class="top-bar-right">
+                <span class="resto-name">
+                    <i class="fas fa-store"></i> Restoran Pak Haji Ali &amp; Muiz Hot Chicken – Subang Jaya (USJ 8)
+                </span>
+                <a href="https://g.page/r/CUrZw9xvAXIPEBE" target="_blank" rel="noopener" class="map-link">
+                    <i class="fas fa-map-pin"></i> Google Maps
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== HERO IMAGE ===== -->
+        <div class="hero-image">
+            <img src="/images/logo.webp" alt="Restoran Pak Haji Ali & Muiz Hot Chicken – Case Study USJ 8 Subang Jaya" loading="lazy" />
+        </div>
+
+        <!-- ===== BLOG HEADER ===== -->
+        <header class="blog-header">
+            <div class="blog-meta">
+                <span><i class="fas fa-calendar-alt"></i> December 11, 2026</span>
+                <span><i class="fas fa-tag"></i> Case Study</span>
+                <span><i class="fas fa-clock"></i> 7 min read</span>
+                <span><i class="fas fa-store" style="color:#c0392b;"></i> Written by us</span>
+            </div>
+            <h1 class="blog-title">
+                Case Study: How Two Engineers Turned a Neighbourhood Shoplot into a <span class="highlight">Franchise-Tech &amp; Corridor Play</span>
+            </h1>
+            <div class="blog-subtitle">
+                <i class="fas fa-quote-left"></i>
+                "We opened in a hidden residential shoplot in USJ 8 with no main-road frontage — so we engineered the customer acquisition instead of buying it."
+            </div>
+        </header>
+
+        <!-- ===== BLOG BODY ===== -->
+        <article class="blog-body">
+
+            <p>
+                This is our own case study, written by us. <strong>Restoran Pak Haji Ali &amp; Muiz Hot Chicken</strong>
+                opened on <strong>1 May 2026</strong> in <strong>Subang Perdana Goodyear Court 6 (USJ 8), Subang Jaya</strong>.
+                On the surface, we look like a standard neighbourhood eatery. In reality, we built ourselves as a
+                tech-enabled, multi-engine customer acquisition system — because as two engineers, that was the only
+                way we knew how to do it.
+            </p>
+
+            <p>
+                Within roughly <strong>seven months</strong>, we lined up a second storefront just
+                <strong>~1 km down the exact same road</strong> (Persiaran Mulia) at Goodyear Court 9 (USJ 14),
+                directly beside an entrenched <strong>24-hour mamak giant</strong>. Under normal retail rules, that
+                looks reckless. Under a hub-and-spoke model, it works cleanly. Here is exactly how we did it,
+                including the numbers.
+            </p>
+
+            <p>
+                We are <strong>JAKIM Halal certified</strong> and <strong>MeSTI certified</strong> by the Ministry
+                of Health Malaysia. Everything below sits under that same certified roof.
+            </p>
+
+            <h2>🧠 Why we refused to run a restaurant the normal way</h2>
+
+            <p>
+                I'm Nalif — I handle operations and brand strategy. My brother Ali handles the software and
+                infrastructure, and he treats software as a primary competitive moat rather than an afterthought.
+                We came from mechanical engineering and chemical engineering technology, not from a restaurant family.
+                That turned out to be an advantage: we looked at F&amp;B as an <strong>optimisation and systems-engineering
+                problem</strong>, not a recipe contest.
+            </p>
+
+            <p>
+                Traditional operators compete on recipes or on how big a dining room they can rent. We couldn't.
+                Our shoplot is buried inside a residential area — no drive-by traffic, no prime main-road rent
+                we could justify, and no budget to burn on ads. So instead of spending our way out of the problem,
+                we engineered around it.
+            </p>
+
+            <h2>🍗 Four engines stacked under one roof</h2>
+
+            <p>
+                To survive in a hidden residential shoplot without paying prime main-road rent, we stacked four
+                distinct value drivers under one roof. Each one solves a different problem, and each one feeds the next.
+            </p>
+
+            <div class="usp-list">
+                <div class="usp-item">
+                    <span class="icon">📦</span>
+                    <h4>Paid Foot-Traffic Hook</h4>
+                    <p>Official Shopee SPX &amp; TikTok Shop Yoyi parcel counter. Handling fees subsidise rent — the smell of fried chicken does the selling.</p>
+                </div>
+                <div class="usp-item">
+                    <span class="icon">🍚</span>
+                    <h4>High-Frequency Staples</h4>
+                    <p>Nasi Bujang (RM3.90), Nasi Kandar Muiz Hot Chicken (RM6.90), Mee Pak Haji Ali (RM6.90), Bakso (RM5.90), Roti Canai.</p>
+                </div>
+                <div class="usp-item">
+                    <span class="icon">🔥</span>
+                    <h4>Viral Franchise Pull</h4>
+                    <p>Muiz Hot Chicken boxes (RM10.00–RM13.00+ Regular; Happy Boxes) and Nasi Ayam Gepuk Muiz — instant trust, higher tickets.</p>
+                </div>
+                <div class="usp-item">
+                    <span class="icon">☕</span>
+                    <h4>Premium Beverage Layer</h4>
+                    <p>ZUS Coffee Ngupi pairings plus traditional teh and kopi. Kills group veto-voting and lifts spend per table.</p>
+                </div>
+            </div>
+
+            <p>
+                The parcel counter is the engine most people miss. Resident errands become daily walk-ins.
+                The handling fees pay part of our rent and utilities, and impulse <em>tapau</em> purchases happen
+                on their own. Meanwhile the budget staples capture daily breakfast, lunch and dinner from students
+                and residents who don't eat fast food every day — and the viral Muiz brand piggybacks on
+                <strong>180–200+ outlets nationwide</strong> and roughly <strong>RM45M in annual sales</strong>
+                for search volume and trust we never had to pay for.
+            </p>
+
+            <h2>🛡️ The digital defence: how we made ourselves impossible to replace</h2>
+
+            <p>
+                In conventional franchising, a single unit operator has zero leverage. HQ can swap you out whenever
+                they like. We didn't want to be in that position, so we went looking for a blind spot — and we found
+                a big one.
+            </p>
+
+            <div class="awards-list">
+                <div class="award-item">
+                    <span class="icon">🔍</span>
+                    <h4>The Gap</h4>
+                    <p>Muiz scaled fast via roadside stalls and viral TikTok, running on a .com.my domain with no enterprise ordering platform.</p>
+                </div>
+                <div class="award-item">
+                    <span class="icon">🚀</span>
+                    <h4>The Move</h4>
+                    <p>We secured muizhotchicken.com and built a PWA ordering system with integrated payments and WhatsApp rails.</p>
+                </div>
+                <div class="award-item">
+                    <span class="icon">🛡️</span>
+                    <h4>The Payoff</h4>
+                    <p>Direct web orders bypass the 25–35% GrabFood and Foodpanda commissions — and we became HQ's digital partner.</p>
+                </div>
+            </div>
+
+            <p>
+                The payoff was bigger than margin protection. By hosting HQ's corporate brand showcase and serving
+                as the brand's primary search funnel, a single Subang Jaya franchisee quietly became the
+                <strong>de facto digital and technology partner for a 200+ branch network</strong>. That is leverage
+                no amount of roadside footfall can buy.
+            </p>
+
+            <h2>📍 Why we opened a second branch 1 km down the same road</h2>
+
+            <p>
+                Our second outlet at Goodyear Court 9 (USJ 14) looks like self-cannibalisation on paper. It's roughly
+                a kilometre from our flagship, on the exact same road, right next to Restoran Nasi Kandar Maju &amp; Maju —
+                a 24-hour institution. Here is how we avoided eating ourselves alive:
+            </p>
+
+            <div class="location-tags">
+                <span>USJ 8 — The Hub</span>
+                <span>USJ 14 — The Spoke</span>
+                <span>No parcel duplication</span>
+                <span>Delivery stays centralised</span>
+                <span>1 km apart</span>
+                <span>Same road: Persiaran Mulia</span>
+            </div>
+
+            <p>
+                <strong>No parcel duplication.</strong> Parcel collection stays exclusively at USJ 8. That protects the
+                Goodyear Court 6 resident habit loop instead of splitting local parcel volume between two pins
+                a kilometre apart.
+            </p>
+
+            <p>
+                <strong>Delivery stays centralised at USJ 8.</strong> USJ 8 already covers the Subang Jaya and USJ
+                delivery radius. Keeping GrabFood, Foodpanda and ShopeeFood concentrated there prevents algorithm
+                dilution, preserves our review density, and keeps delivery riders out of USJ 14 entirely.
+            </p>
+
+            <p>
+                <strong>We let Maju &amp; Maju bring the traffic.</strong> USJ 14 sits right beside the 24-hour giant
+                and feeds off its heavy road and dining traffic — while selling viral crispy chicken and coffee combos
+                that a traditional mamak simply cannot match. It runs lean, dine-in and takeaway only, at
+                100% full margin.
+            </p>
+
+            <p>
+                <strong>One kilometre is the whole point.</strong> Because both outlets sit on the exact same road,
+                Ali and I share centralised prep, bulk stock and staff between branches in minutes — without
+                stretching our management bandwidth.
+            </p>
+
+            <h2>🏆 Three things we'd tell anyone trying this</h2>
+
+            <div class="awards-list">
+                <div class="award-item">
+                    <span class="icon">📝</span>
+                    <h4>1. Solve Acquisition First</h4>
+                    <p>Use an errand-based utility — parcel pickup — to get paid to bring customers inside, instead of paying main-road rent on day one.</p>
+                </div>
+                <div class="award-item">
+                    <span class="icon">🌐</span>
+                    <h4>2. Claim the .com</h4>
+                    <p>If a growing brand lacks enterprise web infrastructure, owning its primary funnel turns a replaceable operator into an ecosystem partner.</p>
+                </div>
+                <div class="award-item">
+                    <span class="icon">⚙️</span>
+                    <h4>3. Split Fulfilment from Front-of-House</h4>
+                    <p>When clustering outlets, let one absorb parcels, delivery apps and bulk storage — the other captures high-margin street walk-ins.</p>
+                </div>
+            </div>
+
+            <h2>❓ Frequently Asked Questions</h2>
+            <div class="faq-section">
+                <div class="faq-item">
+                    <h3>Who wrote this case study?</h3>
+                    <p>We did — the operators of Restoran Pak Haji Ali &amp; Muiz Hot Chicken, USJ 8. This is a first-hand account of how we built the business in 2026, not a third-party review.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Where are your two outlets located?</h3>
+                    <p>Our flagship is at J2-00-04, Subang Perdana Phase 3, Persiaran Mulia, Goodyear Court 6, USJ 8. Our second outlet is at Goodyear Court 9, USJ 14 — roughly 1 km down the same road, beside Restoran Nasi Kandar Maju &amp; Maju.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Why open two outlets so close together?</h3>
+                    <p>Because they do different jobs. USJ 8 is the hub — parcel counter, delivery-app fulfilment, bulk storage and prep. USJ 14 is the spoke — a lean, dine-in and takeaway outlet that captures high-margin street traffic beside a 24-hour anchor. Keeping them 1 km apart on the same road also lets us share stock, prep and staff in minutes.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I order directly instead of through delivery apps?</h3>
+                    <p>Yes. We built a PWA ordering system on muizhotchicken.com with integrated payments and WhatsApp ordering rails. Direct orders bypass the 25–35% commissions charged by delivery platforms.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is the food halal and certified?</h3>
+                    <p>Yes. Both outlets operate under a JAKIM Halal certified and MeSTI certified roof, verified by the Ministry of Health Malaysia.</p>
+                </div>
+            </div>
+
+            <!-- ===== CTA BOX ===== -->
+            <div class="cta-box">
+                <h3>🍗 Come see the system in action</h3>
+                <p>
+                    Drop by our USJ 8 flagship — pick up a parcel, grab a Muiz Hot Chicken box, and see the four
+                    engines working under one roof. Or order direct and skip the app commissions.
+                </p>
+                <div class="btn-group">
+                    <a href="https://muizhotchicken.com/#fullMenu" class="btn-cta">
+                        <i class="fas fa-utensils"></i> Explore Our Menu
+                    </a>
+                    <a href="https://wa.me/60179081447?text=I%20read%20your%20case%20study%20-%20I%20want%20to%20order" target="_blank" class="btn-cta btn-cta-outline">
+                        <i class="fab fa-whatsapp"></i> Order Now
+                    </a>
+                </div>
+                <p style="margin-top:1.2rem;font-size:0.9rem !important;color:#7a6a5c;">
+                    <i class="fas fa-map-pin"></i> J2-00-04, Subang Perdana, Persiaran Mulia, USJ 8, Subang Jaya.
+                </p>
+            </div>
+
+        </article>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="blog-footer">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <h3>Restoran Pak Haji Ali &amp; Muiz Hot Chicken</h3>
+                    <p>Subang Jaya (USJ 8) • JAKIM Halal • Est. 2026</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/61591075012810/" target="_blank" aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@muiz.fried.chicken" target="_blank" aria-label="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@MHCRestoranPakHajiAli" target="_blank" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="https://g.page/r/CUrZw9xvAXIPEBE" target="_blank" aria-label="Google Maps">
+                        <i class="fas fa-map-pin"></i>
+                    </a>
+                </div>
+                <div class="footer-copy">
+                    &copy; 2026 Restoran Pak Haji Ali &amp; Muiz Hot Chicken — Subang Jaya (USJ 8).
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    <!-- /blog-container -->
+
+</body>
+</html>
